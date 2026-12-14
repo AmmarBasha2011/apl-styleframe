@@ -1,0 +1,20 @@
+{
+  "name": "styleframe",
+  "package": "styleframe",
+  "version": "1.0.0",
+  "title": "مكتبة styleframe للغة APL",
+  "description": "مكتبة styleframe للغة APL. كلمات عربية للغة APL تلف حزمة styleframe.",
+  "entry": "styleframe_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "styleframe"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "styleframe"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-styleframe"
+}
